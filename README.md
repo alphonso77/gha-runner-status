@@ -1,5 +1,7 @@
 # gha-runner-status
 
+> **Superseded by [infra-status](https://github.com/alphonso77/infra-status)**, which carries these runner checks over unchanged and adds a Mac server section. This repo is archived. To move your config: `jq '{runners: {repo, hosts: .runners}}' ~/.config/runner-status/config.json > ~/.config/infra-status/config.json`.
+
 A terminal status screen for self-hosted GitHub Actions runners. It shows what GitHub thinks each runner is doing next to what the runner's own logs say, and flags where the two disagree.
 
 ```
